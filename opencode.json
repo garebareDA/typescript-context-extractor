@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "typescript-agent": {
+      "type": "local",
+      "command": ["node", "dist/agent-server.js"],
+      "enabled": true
+    }
+  }
+}
